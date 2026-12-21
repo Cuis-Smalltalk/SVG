@@ -209,10 +209,10 @@ SVGTransform class
 	instanceVariableNames: ''!
 
 
-!SVGElementMorph commentStamp: '<historical>' prior: 0!
+!SVGElementMorph commentStamp: '<historical>'!
 See class methods in 'examples' category in SVGMainMorph.!
 
-!SVGMainMorph commentStamp: '<historical>' prior: 0!
+!SVGMainMorph commentStamp: '<historical>'!
 See class methods in 'examples' category.!
 
 !SVGElementMorph methodsFor: 'building' stamp: 'jmv 21/Apr/2025 15:11:47'!
